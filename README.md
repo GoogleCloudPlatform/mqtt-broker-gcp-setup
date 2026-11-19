@@ -1,3 +1,9 @@
+![status: inactive](https://img.shields.io/badge/status-inactive-red.svg)
+
+This project is no longer actively developed or maintained.
+
+For new work on this, check out [Connected device architectures on Google Cloud](https://docs.cloud.google.com/architecture/connected-devices).
+
 # Deploy and run MQTT brokers on GKE
 This repository contains reference samples for deploy and run the [EMQX MQTT broker](terraform/emqx/README.md) on Google Kubernetes Engine.
 
